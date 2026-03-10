@@ -1,0 +1,130 @@
+
+import { Activity, LevelId } from './types';
+
+export const ACTIVITIES: Activity[] = [
+  // EASY LEVEL: Select correct word
+  {
+    id: 'e1',
+    levelId: LevelId.EASY,
+    image: 'https://picsum.photos/seed/orange/400/400',
+    instruction: 'Elige la palabra correcta que muestra la imagen.',
+    correctAnswer: 'naranja',
+    options: ['caranja', 'naranja'],
+  },
+  {
+    id: 'e2',
+    levelId: LevelId.EASY,
+    image: 'https://picsum.photos/seed/elephant/400/400',
+    instruction: 'Elige la palabra correcta que muestra la imagen.',
+    correctAnswer: 'elefante',
+    options: ['elefante', 'elefanve'],
+  },
+  {
+    id: 'e3',
+    levelId: LevelId.EASY,
+    image: 'https://picsum.photos/seed/icecream/400/400',
+    instruction: 'Elige la palabra correcta que muestra la imagen.',
+    correctAnswer: 'helado',
+    options: ['helado', 'hegalo'],
+  },
+  {
+    id: 'e4',
+    levelId: LevelId.EASY,
+    image: 'https://picsum.photos/seed/scissors/400/400',
+    instruction: 'Elige la palabra correcta que muestra la imagen.',
+    correctAnswer: 'tijeras',
+    options: ['tijeras', 'tiseras'],
+  },
+  {
+    id: 'e5',
+    levelId: LevelId.EASY,
+    image: 'https://picsum.photos/seed/star/400/400',
+    instruction: 'Elige la palabra correcta que muestra la imagen.',
+    correctAnswer: 'estrella',
+    options: ['estrella', 'esprella'],
+  },
+
+  // MEDIUM LEVEL: Repeat word
+  {
+    id: 'm1',
+    levelId: LevelId.MEDIUM,
+    image: 'https://picsum.photos/seed/apple/400/400',
+    instruction: 'Mira la imagen y repite conmigo la siguiente palabra: manzana.',
+    correctAnswer: 'manzana',
+  },
+  {
+    id: 'm2',
+    levelId: LevelId.MEDIUM,
+    image: 'https://picsum.photos/seed/banana/400/400',
+    instruction: 'Mira la imagen y repite conmigo la siguiente palabra: plátano.',
+    correctAnswer: 'plátano',
+  },
+  {
+    id: 'm3',
+    levelId: LevelId.MEDIUM,
+    image: 'https://picsum.photos/seed/car/400/400',
+    instruction: 'Mira la imagen y repite conmigo la siguiente palabra: coche.',
+    correctAnswer: 'coche',
+  },
+  {
+    id: 'm4',
+    levelId: LevelId.MEDIUM,
+    image: 'https://picsum.photos/seed/dog/400/400',
+    instruction: 'Mira la imagen y repite conmigo la siguiente palabra: perro.',
+    correctAnswer: 'perro',
+  },
+  {
+    id: 'm5',
+    levelId: LevelId.MEDIUM,
+    image: 'https://picsum.photos/seed/cat/400/400',
+    instruction: 'Mira la imagen y repite conmigo la siguiente palabra: gato.',
+    correctAnswer: 'gato',
+  },
+
+  // HARD LEVEL: Complete word
+  {
+    id: 'h1',
+    levelId: LevelId.HARD,
+    image: 'https://picsum.photos/seed/cat_small/400/400',
+    instruction: 'Completa la palabra que muestra la imagen.',
+    correctAnswer: 'a',
+    wordWithGap: 'g _ t o',
+    options: ['a', 'e', 'i', 'o'],
+  },
+  {
+    id: 'h2',
+    levelId: LevelId.HARD,
+    image: 'https://picsum.photos/seed/dog_small/400/400',
+    instruction: 'Completa la palabra que muestra la imagen.',
+    correctAnswer: 'r',
+    wordWithGap: 'p e _ r o',
+    options: ['r', 'l', 'm'],
+  },
+  {
+    id: 'h3',
+    levelId: LevelId.HARD,
+    image: 'https://picsum.photos/seed/house/400/400',
+    instruction: 'Completa la palabra que muestra la imagen.',
+    correctAnswer: 's',
+    wordWithGap: 'c a _ a',
+    options: ['s', 'm', 'l'],
+  },
+  {
+    id: 'h4',
+    levelId: LevelId.HARD,
+    image: 'https://picsum.photos/seed/sun/400/400',
+    instruction: 'Completa la palabra que muestra la imagen.',
+    correctAnswer: 'o',
+    wordWithGap: 's _ l',
+    options: ['a', 'e', 'o'],
+  },
+  {
+    id: 'h5',
+    levelId: LevelId.HARD,
+    image: 'https://picsum.photos/seed/moon/400/400',
+    instruction: 'Completa la palabra que muestra la imagen.',
+    correctAnswer: 'u',
+    wordWithGap: 'l _ n a',
+    options: ['u', 'i', 'a'],
+  },
+];
